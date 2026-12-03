@@ -1,0 +1,7 @@
+Northline catalog validation
+Executed: 2026-12-03T23:10:08.563Z
+Runner: node tests/validate.js
+
+PASS T01 — expected: All 24 records and source values match; duplicates are retained; catalog search, filters, and sorting work | observed: 24/24 records match CSV; 8 distinct IDs; duplicate, search, category, and sort assertions passed
+PASS T02 — expected: Empty input has no products; missing file has a clear error and no products | observed: Empty array returned empty state; HTTP 404 returned an explicit error and zero products
+PASS T03 — expected: Both invalid records are excluded and field-specific validation errors are returned | observed: 2 invalid records excluded with price/stock errors; 1 valid record retained

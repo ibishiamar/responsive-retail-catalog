@@ -1,0 +1,4 @@
+case_id,input,expected,observed,result
+T01,Original dataset (24 records),Read and render all 24 valid records with source values intact,,
+T02,Empty array and missing data file,Show empty state or clear load error without crashing or fake products,,
+T03,Record with negative price or stock,Detect and exclude invalid record; show a clear validation error,,

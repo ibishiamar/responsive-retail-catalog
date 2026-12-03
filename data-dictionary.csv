@@ -1,0 +1,6 @@
+field,type,description,validation
+product_id,string,Source product identifier; duplicates are preserved,Non-empty string
+name,string,Source product name; Sample A/B/C values are retained,Non-empty string
+category,string,Source product category,Non-empty string
+price,number,Source numeric price with no currency specified,Finite number greater than or equal to 0
+stock,integer,Source quantity available; 0 means Out of Stock,Non-negative integer

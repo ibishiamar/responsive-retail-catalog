@@ -1,0 +1,4 @@
+case_id,input,expected,observed,result
+T01,products.json and practice-data-original.csv (24 records),"All 24 records and source values match; duplicates are retained; catalog search, filters, and sorting work","24/24 records match CSV; 8 distinct IDs; duplicate, search, category, and sort assertions passed",PASS
+T02,Empty array and simulated missing data file (HTTP 404),Empty input has no products; missing file has a clear error and no products,Empty array returned empty state; HTTP 404 returned an explicit error and zero products,PASS
+T03,One negative-price record and one negative-stock record,Both invalid records are excluded and field-specific validation errors are returned,2 invalid records excluded with price/stock errors; 1 valid record retained,PASS

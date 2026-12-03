@@ -1,0 +1,33 @@
+Northline catalog browser checks
+Executed: 2026-12-03
+Application: http://127.0.0.1:8000/
+
+NORMAL DATA
+- 24 product cards rendered from products.json.
+- Desktop layout: 4 columns at a 1006px browser viewport.
+- Tablet layout: 3 columns at 900px.
+- Mobile layout: 2 columns at 390px and 414px.
+- Narrow layout: 1 column at 360px.
+- Home category filter: 2 records.
+- PRODUCT-001 search: 3 records; duplicate IDs remain visible independently.
+- No-match search: empty-results state displayed.
+- Price ascending: first displayed price is 52 price units.
+- No JavaScript or console errors during normal data load and control interaction.
+
+EMPTY DATA
+- Intercepted products.json response with an empty JSON array.
+- Empty-data heading displayed; zero product cards rendered.
+
+INVALID DATA
+- Intercepted a response containing one negative-price record and one valid record.
+- Invalid record excluded with a field-specific price validation message.
+- Valid record rendered; one product card displayed.
+
+MISSING DATA
+- Intercepted products.json with HTTP 404.
+- Clear HTTP 404 error message displayed; zero product cards rendered.
+- Chromium logged the expected failed-resource message for the simulated 404; this was not a JavaScript exception.
+
+SCREENSHOTS
+- desktop-screenshot.png: captured from the running application at a desktop viewport; all 24 records are visible in four columns.
+- mobile-screenshot.png: captured at a 414px mobile viewport; records display in two columns.
